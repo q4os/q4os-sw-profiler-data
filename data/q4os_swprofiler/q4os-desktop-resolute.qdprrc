@@ -10,61 +10,7 @@ hwreq=2200
 need_sse2=1
 profile_parent=q4os-basic-resolute
 packages_base= \
- iamerican::all::all::en wamerican::all::all::en \
- ibritish::all::all::en wbritish::all::all::en \
- ibulgarian::all::all::bg wbulgarian::all::all::bg \
- idanish::all::all::da wdanish::all::all::da \
- idutch::all::all::nl wdutch::all::all::nl \
- iesperanto::all::all::eo wesperanto::all::all::eo \
- ispanish::all::all::es wspanish::all::all::es \
- ingerman::all::all::de wngerman::all::all::de wgerman-medical::all::all::de \
- igaelic::all::all::gd wgaelic::all::all::gd \
- iirish::all::all::ga wirish::all::all::ga \
- iitalian::all::all::it witalian::all::all::it \
- imanx::all::all::gv wmanx::all::all::gv \
- ipolish::all::all::pl wpolish::all::all::pl \
- iczech::all::all::cs \
- iestonian::all::all::et \
- ifaroese::all::all::fo wfaroese::all::all::fo \
- itagalog::all::all::tl \
- iukrainian::all::all::uk wukrainian::all::all::uk \
- iportuguese::all::all::pt wportuguese::all::all::pt \
- ibrazilian::all::all::pt wbrazilian::all::all::pt brazilian-conjugate::all::all::pt \
- ihungarian::all::all::hu \
- inorwegian::all::all::no wnorwegian::all::all::no \
- irussian::all::all::ru \
- icatalan::all::all::ca wcatalan::all::all::ca \
- iswedish::all::all::sv wswedish::all::all::sv \
- ifrench::all::all::fr wfrench::all::all::fr \
- fonts-thai-tlwg::all::all::th \
- fonts-indic::all::all::bn,gu,pa,kn,ml,or,ta.te \
- fonts-noto-cjk::all::all::ja,zh,ko,th,ar,he \
- fonts-dejavu \
- fcitx5::all::all::ja,zh,ko fcitx5-hangul::all::all::ko fcitx5-mozc::all::all::ja \
- fcitx5-chewing::all::all::zh fcitx5-chinese-addons::all::all::zh \
- lsof rsync bzip2 zip unzip unrar-free pigz kbd console-setup iproute2 hdparm udisks2 dosfstools mtools \
- ntfs-3g exfatprogs eject gdisk xfonts-utils rfkill ::disable__wireless-tools cpuid \
- bind9-dnsutils ::disable__hddtemp tree powertop usbutils pcmciautils keyutils curl discover \
- nftables avahi-daemon avahi-autoipd avahi-utils \
- bluetooth bluez-obexd bluez-cups \
- pipewire pipewire-audio pipewire-bin pipewire-alsa pipewire-pulse libspa-0.2-bluetooth \
- cups cups-bsd cups-pk-helper printer-driver-all openprinting-ppds hplip system-config-printer-udev \
- samba-common samba-dsdb-modules samba-vfs-modules cifs-utils alsa-utils \
- gtk2-engines read-edid vdpauinfo clinfo \
- ffmpeg irqbalance acpitool \
- fonts-ubuntu haveged diffutils e2fsprogs findutils \
- 7zip keyboard-configuration lame alsa-base ubuntu-drivers-common \
- language-pack-##subst_lcode## language-pack-##subst_lcode##-base \
- mokutil ncurses-base ncurses-bin os-prober policykit-desktop-privileges \
- plocate pciutils poppler-data python3-nacl python3-pymacaroons \
- language-selector-common snapd xorg xinput inputattach smbclient \
- va-driver-all twolame gstreamer1.0-vaapi gstreamer1.0-gl \
- gstreamer1.0-x gstreamer1.0-plugins-base gstreamer1.0-plugins-good gstreamer1.0-plugins-ugly gstreamer1.0-libav \
- adduser cpio cron debconf dhcpcd-base dmidecode ed ethtool file ftp libpam-systemd logrotate lshw media-types \
- netbase netplan.io numactl parted procps sensible-utils sysstat tcpdump time tzdata uuid-runtime xz-utils \
- secureboot-db \
- linux-image-##subst_unamer## \
- \
+ snapd \
  linux-headers-##subst_unamer## linux-##subst_unamer## \
  fonts-symbola fonts-droid-fallback::all::[!]trinity amd64-microcode::amd64 intel-microcode::i386 \
  lm-sensors inxi ifuse libimobiledevice-utils \
@@ -81,29 +27,20 @@ packages_base= \
  firefox firefox-locale-##subst_lcode## \
  ubuntu-restricted-addons
 
-packages_laptop=tdepowersave-trinity::all::trinity
-packages_crypt=keyutils cryptsetup cryptsetup-bin ::disable__cryptsetup-initramfs systemd-cryptsetup
-packages_qemuguest=qemu-guest-agent::amd64,i386
+packages_laptop=
+packages_crypt=
+packages_qemuguest=
 
-packages_base_trinity=q4os-desktop-trinity q4os-wallpapers \
- oxygen-icon-theme pinentry-tqt \
- libarts1-audiofile-trinity libarts1-mpeglib-trinity tdebase-tdeio-smb-trinity \
- kcalc-trinity kamera-trinity tdewalletmanager-trinity tde-i18n-##subst_lcode##-trinity \
- tdeadmin-tdefile-plugins-trinity tdeaddons-tdefile-plugins-trinity \
- tdemultimedia-tdefile-plugins-trinity tdenetwork-tdefile-plugins-trinity \
- tdegraphics-tdefile-plugins-trinity kate-plugins-trinity \
+packages_base_trinity= \
  konq-plugins-trinity xdg-desktop-portal-trinity::amd64 \
  libarts1-xine-trinity ksensors-trinity ark-trinity ksnapshot-trinity kmag-trinity krec-trinity \
  kcharselect-trinity system-config-printer amarok-trinity \
  dolphin-trinity gwenview-trinity gwenview-i18n-trinity kmines-trinity kbounce-trinity kolourpaint-trinity \
  ::disable__pavucontrol-qt k3b-trinity kpdf-trinity \
  q4os-updater q4os-synaptic-trinity
-packages_base_plasma=q4os-desktop-plasma dolphin kwrite \
- pinentry-qt print-manager sweeper kde-spectacle kmag ark kcalc debconf-kde-helper \
- plasma-thunderbolt kamera kio-audiocd qt5-image-formats-plugins \
- kde-config-gtk-style-preview kde-config-updates kdenetwork-filesharing \
+packages_base_plasma= \
  ufw plasma-firewall \
- plasma-discover plasma-discover-backend-flatpak::amd64 kde-config-flatpak::amd64 xdg-desktop-portal-kde::amd64 \
+ plasma-discover-backend-flatpak::amd64 kde-config-flatpak::amd64 xdg-desktop-portal-kde::amd64 \
  k3b kcharselect krusader gwenview \
  plasma-widgets-addons konq-plugins plasma-browser-integration fcitx5-config-qt::all::all::ja,zh \
  plasma-runners-addons ffmpegthumbs skanlite okular konversation krdc ktorrent kdeconnect ksystemlog \
@@ -111,21 +48,21 @@ packages_base_plasma=q4os-desktop-plasma dolphin kwrite \
  kubuntu-restricted-addons kubuntu-wallpapers \
  plasma-workspace-wallpapers kio-fuse kio-admin \
  plasma-discover-backend-snap::amd64 plasma-discover-backend-fwupd::amd64
-packages_base_lxqt=q4os-desktop-lxqt
-packages_base_xfce=xfce4 \
- gnome-software-plugin-flatpak::amd64 gnome-software
-packages_base_lxde=lxde
-packages_base_mate=mate-desktop-environment-core
+packages_base_lxqt=
+packages_base_xfce=gnome-software-plugin-flatpak::amd64 gnome-software
+packages_base_lxde=
+packages_base_mate=
 
-packages_base_budgie=q4os-desktop-budgie \
+packages_base_budgie= \
  gnome-system-monitor \
  gnome-disk-utility \
  gnome-software \
  fonts-dejavu \
  pavucontrol
 
-packages_base_cinnamon=cinnamon-core gnome-software-plugin-flatpak::amd64 gnome-software
-packages_base_gnome=gnome-core gnome-software-plugin-flatpak::amd64 gnome-software \
+packages_base_cinnamon=gnome-software-plugin-flatpak::amd64 gnome-software
+packages_base_gnome= \
+ gnome-software-plugin-flatpak::amd64 gnome-software \
  libreoffice-gnome
 ;packages_base_amd64=
 ;packages_base_i386=

@@ -1,3 +1,13 @@
+q4os-sw-profiler-data (4.31.0-a1) UNRELEASED; urgency=medium
+
+  * The Desktop profiles inherit from the Basic profiles: each q4os-desktop-<cn>
+    profile lists only what it adds to its profile_parent q4os-basic-<cn>; the
+    profiler (q4os-sw-profiler-common 4.17.0-a1) adds the parent's packages back on
+    top, so the resolved profiles are unchanged. Breaks the profilers that do
+    not resolve inheritance - they would apply a Desktop profile without Basic.
+
+ -- Q4OS Team <q4os@q4os.org>  Thu, 01 Oct 2026 19:56:06 +0200
+
 q4os-sw-profiler-data (4.30.1-a1) UNRELEASED; urgency=medium
 
   * Move to debhelper 13 compatibility level

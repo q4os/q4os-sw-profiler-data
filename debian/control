@@ -13,5 +13,5 @@ Recommends:
 Conflicts:
 Provides:
 Replaces:
-Breaks:
+Breaks: q4os-sw-profiler-common (<< 4.17.0-a1), q4os-sw-profiler (<< 4.16.0-a1)
 Description: Q4OS desktop profiler data
