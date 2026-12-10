@@ -1,3 +1,12 @@
+q4os-sw-profiler-data (4.31.1-a1) UNRELEASED; urgency=medium
+
+  * Desktop profiles install unattended-upgrades next to the update manager,
+    which keeps automatic updates off until the user enables them. q4os-desktop
+    no longer recommends it, so Basic, Pure and Live installs have no automatic
+    updates, as Debian by default.
+
+ -- Q4OS Team <q4os@q4os.org>  Thu, 10 Dec 2026 19:48:00 +0100
+
 q4os-sw-profiler-data (4.31.0-a1) UNRELEASED; urgency=medium
 
   * The Desktop profiles inherit from the Basic profiles: each q4os-desktop-<cn>

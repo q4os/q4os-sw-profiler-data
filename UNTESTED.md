@@ -1,0 +1,7 @@
+# Untested changes
+
+- 2026-12-10 (a165, 4.31.1-a1, from the a156 tester round): the 8 q4os-desktop-<cn>.qdprrc profiles install
+  unattended-upgrades next to q4os-updater (packages_base_trinity; the Plasma Desktop uses Discover and has no
+  q4os-updater). q4os-desktop no longer recommends it, so Basic, Pure and Live get no automatic updates, as Debian.
+  Built and compared with the published 4.31.0-a1 deb only (just those 8 lines differ). Test: fresh Desktop
+  (Trinity) install - unattended-upgrades installed, the update manager keeps automatic updates off until enabled.

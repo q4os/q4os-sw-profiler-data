@@ -38,7 +38,7 @@ packages_base_trinity= \
  kcharselect-trinity system-config-printer amarok-trinity \
  dolphin-trinity gwenview-trinity gwenview-i18n-trinity kmines-trinity kbounce-trinity kolourpaint-trinity \
  pavucontrol-qt k3b-trinity kpdf-trinity \
- q4os-updater q4os-updater-trinity q4os-synaptic-trinity
+ q4os-updater q4os-updater-trinity q4os-synaptic-trinity unattended-upgrades
 packages_base_plasma= \
  ufw plasma-firewall \
  plasma-discover plasma-discover-backend-flatpak::amd64 kde-config-flatpak::amd64 xdg-desktop-portal-kde::amd64 \
