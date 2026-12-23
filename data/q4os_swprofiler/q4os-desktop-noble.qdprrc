@@ -34,7 +34,7 @@ packages_qemuguest=
 packages_base_trinity= \
  konq-plugins-trinity \
  libarts1-xine-trinity ksensors-trinity ark-trinity ksnapshot-trinity kmag-trinity krec-trinity \
- kcharselect-trinity system-config-printer amarok-trinity \
+ kcharselect-trinity system-config-printer amarok-trinity tdenetwork-filesharing-trinity \
  dolphin-trinity gwenview-trinity gwenview-i18n-trinity kmines-trinity kbounce-trinity kolourpaint-trinity \
  ::disable__pavucontrol-qt k3b-trinity kpdf-trinity \
  q4os-updater q4os-updater-trinity q4os-synaptic-trinity unattended-upgrades
