@@ -79,7 +79,7 @@ packages_laptop=tdepowersave-trinity::all::trinity
 packages_crypt=keyutils cryptsetup cryptsetup-bin ::disable__cryptsetup-initramfs systemd-cryptsetup
 packages_qemuguest=qemu-guest-agent::amd64,i386
 
-packages_base_trinity=q4os-desktop-trinity q4os-wallpapers \
+packages_base_trinity=q4os-desktop-trinity lswthemes-debonaire-trinity q4os-wallpapers \
  oxygen-icon-theme pinentry-tqt \
  libarts1-audiofile-trinity libarts1-mpeglib-trinity tdebase-tdeio-smb-trinity \
  kcalc-trinity kamera-trinity tdewalletmanager-trinity tde-i18n-##subst_lcode##-trinity \

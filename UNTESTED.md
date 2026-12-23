@@ -5,3 +5,6 @@
   q4os-updater). q4os-desktop no longer recommends it, so Basic, Pure and Live get no automatic updates, as Debian.
   Built and compared with the published 4.31.0-a1 deb only (just those 8 lines differ). Test: fresh Desktop
   (Trinity) install - unattended-upgrades installed, the update manager keeps automatic updates off until enabled.
+
+- 2026-12-23 (a224, 4.31.2-a1): no konq-plugins on Quark Plasma Desktop (not run on Quark); system-config-printer-common on Plasma
+  (seen on Q4OS 6: the Printers page has no error); the Debonaire theme in the Trinity part of Basic.
