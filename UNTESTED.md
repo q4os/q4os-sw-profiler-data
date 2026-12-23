@@ -8,3 +8,5 @@
 
 - 2026-12-23 (a224, 4.31.2-a1): no konq-plugins on Quark Plasma Desktop (not run on Quark); system-config-printer-common on Plasma
   (seen on Q4OS 6: the Printers page has no error); the Debonaire theme in the Trinity part of Basic.
+
+- 2026-12-23 (a224, TODO 90): Spectacle, Ark and KMag moved from Plasma Basic to Plasma Desktop (bookworm, trixie, forky, noble, resolute; owner 2026-12-20). Checked: both profiles read correctly in a trixie VM, the package update removes nothing. Not checked: applying the profiles, the next live media (smaller Plasma Basic).

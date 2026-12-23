@@ -93,7 +93,7 @@ packages_base_trinity=q4os-desktop-trinity lswthemes-debonaire-trinity q4os-wall
 
 
 packages_base_plasma=q4os-desktop-plasma dolphin kwrite \
- pinentry-qt print-manager system-config-printer-common sweeper kde-spectacle kmag ark kcalc debconf-kde-helper \
+ pinentry-qt print-manager system-config-printer-common sweeper kcalc debconf-kde-helper \
  plasma-thunderbolt kamera kio-audiocd qt5-image-formats-plugins \
  kde-config-gtk-style-preview kde-config-updates kdenetwork-filesharing
 
