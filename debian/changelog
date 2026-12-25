@@ -15,6 +15,8 @@ q4os-sw-profiler-data (4.31.2-a1) UNRELEASED; urgency=medium
     on Plasma, Basic profile 400 MB on Trinity and 1800 MB on Plasma. It was
     2200 and 400 MB on every desktop, a PC sold with 2 GB got "Insufficient
     hardware detected" for the recommended profile (TODO 248)
+  * Saved profiles of the user have a picture in the installer: the Desktop
+    Profiler icon (TODO 246)
 
  -- Q4OS Team <q4os@q4os.org>  Wed, 23 Dec 2026 14:50:09 +0100
 
