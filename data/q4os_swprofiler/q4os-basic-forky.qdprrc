@@ -7,6 +7,7 @@ description_short=The Basic Q4OS Desktop with common utilities, system tools and
 description=Starting configuration for users who want to install desktop applications of their choice. Lightweight slim desktop with common utilities, system tools and libraries.
 description_calamares="For users who prefer a customizable desktop.","The Basic Q4OS Desktop with common utilities, system tools and libraries, lightweight and slim. Starting configuration for users who want to install desktop applications of their choice.","Install process could take a while, as the installer needs to perform an extra configuration and cleanup."
 hwreq=400
+hwreq_plasma=1800
 need_sse2=0
 profile_parent=
 packages_base= \
