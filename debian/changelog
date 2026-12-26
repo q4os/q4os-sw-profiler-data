@@ -17,6 +17,10 @@ q4os-sw-profiler-data (4.31.2-a1) UNRELEASED; urgency=medium
     hardware detected" for the recommended profile (TODO 248)
   * Saved profiles of the user have a picture in the installer: the Desktop
     Profiler icon (TODO 246)
+  * Basic profiles: unrar (Debian non-free, Ubuntu multiverse) in place of
+    unrar-free, which cannot read the RAR 5 archives Windows programs write -
+    Ark crashed on Plasma and showed an empty window on Trinity (a225 F95,
+    F90)
 
  -- Q4OS Team <q4os@q4os.org>  Wed, 23 Dec 2026 14:50:09 +0100
 
