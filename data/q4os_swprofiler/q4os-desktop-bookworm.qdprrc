@@ -1,0 +1,89 @@
+[General]
+name_profile=q4os-desktop-bookworm
+name_apd=Q4OS Desktop
+icon=iconswpr-desktop.png
+rating=7.00
+description_short=Full featured Desktop with Web Browser, Office Suite and recommended applications set.
+description=Recommended for regular users. Full featured Desktop with Web Browser, Office Suite and recommended applications set. Installation could take a while.
+description_calamares="Recommended for regular users.","Full featured Desktop with Web Browser, Office Suite and recommended applications set.","Install process could take a while, as the installer needs to perform an extra configuration and cleanup."
+hwreq=1024
+hwreq_plasma=4096
+diskreq=5000
+need_sse2=1
+profile_parent=q4os-basic-bookworm
+packages_base= \
+ gstreamer1.0-plugins-bad \
+ linux-headers-##subst_unamer##::amd64,i386 \
+ fonts-symbola fonts-droid-fallback::all::[!]trinity amd64-microcode::amd64 intel-microcode::i386 \
+ irqbalance lm-sensors inxi ifuse libimobiledevice-utils \
+ hunspell-##subst_lcode## mythes-##subst_lcode## hyphen-##subst_lcode## \
+ vainfo acpi-support samba nfs-common \
+ flatpak-extq::amd64 software-properties-common \
+ gufw::all::[!]plasma \
+ qbittorrent::all::[!]plasma \
+ aisleriot strawberry::all::[!]trinity ::disable__smtube synaptic::all::[!]plasma \
+ smplayer-extq mpv \
+ libreoffice-extq libreoffice-l10n-##subst_lcode## libreoffice-help-##subst_lcode## \
+ q4os-thunderbird thunderbird-l10n-##subst_lcode## \
+ q4os-chromium \
+ q4os-imager
+
+
+
+packages_laptop=
+packages_crypt=
+packages_qemuguest=
+
+packages_base_trinity= \
+ konq-plugins-trinity \
+ libarts1-xine-trinity ksensors-trinity ark-trinity ksnapshot-trinity kmag-trinity krec-trinity \
+ kcharselect-trinity system-config-printer amarok-trinity tdenetwork-filesharing-trinity \
+ dolphin-trinity gwenview-trinity gwenview-i18n-trinity kmines-trinity kbounce-trinity kolourpaint-trinity \
+ pavucontrol-qt k3b-trinity kpdf-trinity \
+ q4os-updater q4os-updater-trinity q4os-synaptic-trinity unattended-upgrades
+packages_base_plasma= \
+ ufw plasma-firewall \
+ plasma-discover plasma-discover-backend-flatpak::amd64 kde-config-flatpak::amd64 xdg-desktop-portal-kde::amd64 \
+ k3b kcharselect krusader gwenview kde-spectacle kmag ark \
+ plasma-widgets-addons plasma-dataengines-addons konq-plugins plasma-browser-integration fcitx5-config-qt::all::all::ja,zh \
+ plasma-runners-addons ffmpegthumbs skanlite okular konversation krdc ktorrent kdeconnect \
+ plasma-workspace-wallpapers kio-fuse kio-admin \
+ libreoffice-plasma
+
+
+
+packages_base_lxqt=
+packages_base_xfce= \
+ gnome-human-icon-theme \
+ gnome-software-plugin-flatpak::amd64 gnome-software
+packages_base_lxde=
+packages_base_mate=
+
+packages_base_budgie= \
+ gnome-system-monitor \
+ gnome-disk-utility \
+ gnome-software \
+ fonts-dejavu \
+ pavucontrol
+
+packages_base_cinnamon=gdebi gnome-games gnome-software-plugin-flatpak::amd64 gnome-software
+packages_base_gnome= \
+ gdebi gnome-games gnome-photos gnome-software-plugin-flatpak::amd64 gnome-software \
+ libreoffice-gnome
+packages_base_amd64=
+packages_base_i386=
+packages_base_arm64=
+packages_base_armhf=
+packages_esh=
+;packages_esh_vboxguest=virtualbox-guest-extq::amd64
+packages_esh_amd64=
+packages_esh_i386=
+packages_esh_arm64=
+packages_esh_armhf=
+;in_lheaders=1
+;in_libci686=1
+;script_pret=
+;script_post=
+distributions=bookworm;
+;desktops=all;
+architectures=amd64;i386;arm64;armhf;

@@ -1,0 +1,17 @@
+Source: q4os-sw-profiler-data
+Section: none
+Priority: optional
+Maintainer: Q4OS Team <devteam@q4os.org>
+Build-Depends: debhelper-compat (= 13), debhelper (>= 9~), rsync
+Standards-Version: 3.8.4
+
+Package: q4os-sw-profiler-data
+Architecture: all
+Pre-Depends:
+Depends:
+Recommends:
+Conflicts:
+Provides:
+Replaces:
+Breaks: q4os-sw-profiler-common (<< 4.17.0-a1), q4os-sw-profiler (<< 4.16.0-a1)
+Description: Q4OS desktop profiler data
