@@ -14,7 +14,7 @@ profile_parent=q4os-basic-forky
 packages_base= \
  gstreamer1.0-plugins-bad \
  linux-headers-##subst_unamer##::amd64,i386 \
- fonts-symbola fonts-droid-fallback::all::[!]trinity amd64-microcode::amd64 intel-microcode::i386 \
+ fonts-symbola fonts-droid-fallback::all::[!]trinity fonts-noto-cjk amd64-microcode::amd64 intel-microcode::i386 \
  irqbalance lm-sensors inxi ifuse libimobiledevice-utils \
  hunspell-##subst_lcode## mythes-##subst_lcode## hyphen-##subst_lcode## \
  vainfo acpi-support samba nfs-common \
