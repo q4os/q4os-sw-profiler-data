@@ -4,5 +4,8 @@ q4os-sw-profiler-data (4.31.2-a2) UNRELEASED; urgency=medium
   * Desktop profile: fonts for Korean, Chinese and Japanese text
     (fonts-noto-cjk) for every language and both desktops; they came only
     with such a system language before
+  * Desktop profile, Plasma on Debian 13 and 14: e-books (.epub) open in
+    Okular (okular-extra-backends); they opened in the archive tool as a
+    list of files
 
  -- Q4OS Team <q4os@q4os.org>  Wed, 30 Dec 2026 14:54:44 +0100
